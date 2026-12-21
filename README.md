@@ -9,6 +9,7 @@ https://appfabdk.github.io/numatica/privacy/
 - `index.html` — support contact, FAQ, screenshots
 - `guide/index.html` — copy of the in-app user guide
 - `privacy/index.html` — privacy policy
+- `terms/index.html` — terms of service (https://appfabdk.github.io/numatica/terms/)
 
 The previous home of this site, `jthiesen/numatica-support`
 (https://jthiesen.github.io/numatica-support/), is a legacy copy kept live so
