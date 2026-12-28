@@ -34,8 +34,8 @@
     for today. It covers time value of money, cash flows with NPV and IRR, amortization, bonds,
     depreciation, dates, statistics and more.</p>
 
-  <h3>Standard</h3>
-  <p>The basic mode keeps things simple for everyday household calculations.</p>
+  <h3>Basic</h3>
+  <p>Basic mode keeps things simple for everyday household calculations.</p>
 
   <h3>Choice of input method</h3>
   <p>Numatica lets you choose freely between traditional and RPN input. RPN uses a stack and needs
@@ -59,7 +59,9 @@
     <li>Ad-free</li>
     <li>Variables — store and recall values in additional named registers</li>
     <li>Programmer mode — hexadecimal, octal and binary with bitwise operations</li>
-    <li>Fraction mode — perform calculations with fractions and equations</li>
+    <li>Exact answers — fractions and symbolic results such as √2 and π/3 instead of rounded
+      decimals, displayed as full stacked fractions as on paper</li>
+    <li>Equations — rearrange to isolate a variable, or solve for the unknown</li>
     <li>Finance extras — NFV, payback, MIRR and duration, unlimited cash flows and data points,
       simple interest and weighted mean</li>
     <li>Full calculation history — up to 500 entries, versus the 10 most recent in the free version</li>
@@ -97,11 +99,17 @@
 
 <details>
   <summary>What does Numatica Pro include?</summary>
-  <p>A one-time purchase, with no subscription: ad-free use, additional named memory registers (a–z
-    and Greek, beyond the free M0–M9 registers), Programmer mode (hex, octal, binary and bitwise
-    operations), Fraction and equation mode, Finance extras (NFV, payback, MIRR, duration, unlimited
-    cash flows and data points, simple interest and weighted mean), full calculation history (up to
-    500 entries, versus the 10 most recent in the free version), and all future Pro features.</p>
+  <p>A one-time purchase, with no subscription:</p>
+  <ul>
+    <li>No ads</li>
+    <li>Variables: memories named a–z and with Greek letters, beyond the free M0–M9</li>
+    <li>Exact fractions and symbolic results, equations, and stacked fractions in Scientific mode</li>
+    <li>Programmer mode: hex, octal, binary and bitwise operations</li>
+    <li>Finance extras: NFV, payback, MIRR, duration, unlimited cash flows and data points (24 and 50
+      in the free version), simple interest and weighted mean</li>
+    <li>Full calculation history: up to 500 entries, versus the 10 most recent in the free version</li>
+    <li>All future Pro features</li>
+  </ul>
 </details>
 
 <details>
@@ -111,8 +119,25 @@
 </details>
 
 <details>
-  <summary>How do I change between Standard, Scientific, Finance, Date/Time, Fraction and Programmer modes?</summary>
-  <p>Go to <strong>Settings</strong> &rarr; <strong>Calculator Mode</strong>.</p>
+  <summary>How do I change between Basic, Scientific, Finance, Date/Time and Programmer modes?</summary>
+  <p>Go to <strong>Settings</strong> &rarr; <strong>Calculator Mode</strong>. Programmer mode is part of
+    Numatica Pro.</p>
+</details>
+
+<details>
+  <summary>How do I get exact fractions and roots instead of decimals?</summary>
+  <p>With Numatica Pro, choose Scientific mode, then go to <strong>Settings</strong> &rarr;
+    <strong>Evaluation Mode</strong> and pick <strong>Rational</strong>. 1&divide;3 then stays a fraction and
+    √8 becomes 2√2. Numbers you type with a decimal point, and values with units, stay decimal. To stack
+    fractions as on paper, set <strong>Math Display</strong> to <strong>Multiline</strong>.</p>
+  <p>Earlier versions had a separate Fraction mode. It is now part of Scientific mode.</p>
+</details>
+
+<details>
+  <summary>Why does Finance mode give 20 for 3 + 2 &times; 4?</summary>
+  <p>With traditional input, Finance mode calculates from left to right by default, as many financial calculators do.
+    To multiply and divide first, which gives 11, go to <strong>Settings</strong> &rarr;
+    <strong>Order of Operations</strong> and choose <strong>AOS</strong> instead of <strong>Chn</strong>.</p>
 </details>
 
 <details>
@@ -127,28 +152,34 @@
   <summary>Why does the display show fewer digits than I expect?</summary>
   <p>Numatica rounds displayed values to the decimal places you choose in <strong>Settings</strong> while keeping
     full precision internally. A value ending in <strong>&hellip;</strong> has more digits than are shown. To see
-    more of them, choose more decimal places in <strong>Settings</strong> (up to 13).</p>
+    more of them, choose more decimal places in <strong>Settings</strong> (up to 14). Finance mode has its own
+    decimal places setting.</p>
 </details>
 
 <details>
   <summary>Do currency conversions need an internet connection?</summary>
-  <p>Currency conversions use live exchange rates, so they need a connection to update.</p>
+  <p>Only to download the rates. Numatica saves the latest rates on your device, so conversions also work
+    offline once they have been downloaded. If the rates haven't been updated for more than three days,
+    the app tells you.</p>
+  <p>The rates are the European Central Bank's daily reference rates. Your bank or card provider may use a
+    different rate.</p>
 </details>
 
 <details>
   <summary>Where is my data stored?</summary>
-  <p>Your calculations, history, variables and settings are stored only on your device. See the
+  <p>Your calculations, history, variables and settings are stored only on your device, and in your
+    device's own backup if you use one. We never receive them. See the
     <a href="privacy/">Privacy Policy</a> for details.</p>
 </details>
 
 <h2>Screenshots</h2>
 <ul class="shots">
-  <li><figure><button class="zoom" type="button"><img src="img/01-traditional-scientific.png" width="1206" height="2622" loading="lazy" alt="Scientific power: Traditional scientific calculator keypad"></button><figcaption>Traditional scientific mode</figcaption></figure></li>
-  <li><figure><button class="zoom" type="button"><img src="img/02-traditional-standard.png" width="1206" height="2622" loading="lazy" alt="Clean &amp; simple: Standard calculator with calculation tape"></button><figcaption>Traditional standard mode</figcaption></figure></li>
-  <li><figure><button class="zoom" type="button"><img src="img/03-currencies.png" width="1206" height="2622" loading="lazy" alt="Currencies: Live currency conversion browser"></button><figcaption>Currency conversions</figcaption></figure></li>
-  <li><figure><button class="zoom" type="button"><img src="img/04-finance.png" width="1206" height="2622" loading="lazy" alt="Finance: Loan amortization worksheet and financial keypad"></button><figcaption>Finance mode</figcaption></figure></li>
-  <li><figure><button class="zoom" type="button"><img src="img/05-rpn-scientific.png" width="1206" height="2622" loading="lazy" alt="RPN input: Scientific calculator with multi-line stack display"></button><figcaption>RPN scientific mode</figcaption></figure></li>
-  <li><figure><button class="zoom" type="button"><img src="img/06-timezones.png" width="1206" height="2622" loading="lazy" alt="Time zones: Live time zone conversion browser"></button><figcaption>Time zone conversions</figcaption></figure></li>
+  <li><figure><button class="zoom" type="button"><img src="img/01-traditional-scientific.png" width="1206" height="2622" loading="lazy" alt="Scientific power: Traditional scientific calculator with expressions and results"></button><figcaption>Traditional scientific mode</figcaption></figure></li>
+  <li><figure><button class="zoom" type="button"><img src="img/02-finance.png" width="1206" height="2622" loading="lazy" alt="Finance: Loan amortization worksheet and financial keypad"></button><figcaption>Finance mode</figcaption></figure></li>
+  <li><figure><button class="zoom" type="button"><img src="img/03-currencies.png" width="1206" height="2622" loading="lazy" alt="Currencies: Currency conversion with live exchange rates"></button><figcaption>Currency conversions</figcaption></figure></li>
+  <li><figure><button class="zoom" type="button"><img src="img/04-rpn-scientific.png" width="1206" height="2622" loading="lazy" alt="RPN input: Scientific calculator with multi-line stack display"></button><figcaption>RPN scientific mode</figcaption></figure></li>
+  <li><figure><button class="zoom" type="button"><img src="img/05-timezones.png" width="1206" height="2622" loading="lazy" alt="Time zones: Converting a date and time between cities"></button><figcaption>Time zone conversions</figcaption></figure></li>
+  <li><figure><button class="zoom" type="button"><img src="img/06-traditional-basic.png" width="1206" height="2622" loading="lazy" alt="Everyday math: Basic calculator with calculation tape"></button><figcaption>Traditional basic mode</figcaption></figure></li>
   <li><figure><button class="zoom" type="button"><img src="img/07-programmer.png" width="1206" height="2622" loading="lazy" alt="For developers: Programmer mode with hexadecimal keypad"></button><figcaption>Programmer mode</figcaption></figure></li>
 </ul>
 
